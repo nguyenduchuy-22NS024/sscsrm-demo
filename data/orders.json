@@ -1,0 +1,23 @@
+[
+  {
+    "id": "PO-1042",
+    "supplier": "Mekong Office Supply",
+    "item": "Shipping labels",
+    "deliveryDate": "2026-12-24",
+    "status": "Pending"
+  },
+  {
+    "id": "PO-1043",
+    "supplier": "Han River Packaging",
+    "item": "Corrugated cartons",
+    "deliveryDate": "2026-12-23",
+    "status": "In transit"
+  },
+  {
+    "id": "PO-1041",
+    "supplier": "Central Coast Industrial",
+    "item": "Packing tape",
+    "deliveryDate": "2026-12-21",
+    "status": "Received"
+  }
+]

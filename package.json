@@ -2,12 +2,42 @@
   "name": "supplyguard-vulnerability-demo",
   "version": "1.0.0",
   "private": true,
-  "description": "Demo repository for SupplyGuard vulnerability tracking",
+  "description": "Demo repository for the SSCSRM Platform risk management workflow",
   "main": "index.js",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26"
+  },
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "dev": "tsx watch index.js | pino-pretty",
+    "lint": "eslint .",
+    "format:check": "prettier --check index.js eslint.config.cjs data/orders.json public/orders.css test/orders.test.js",
+    "test": "node --test",
+    "check": "run-s lint format:check test"
   },
   "dependencies": {
-    "lodash": "4.18.1"
+    "compression": "1.8.2",
+    "csv-stringify": "6.9.0",
+    "date-fns": "4.4.0",
+    "dotenv": "18.0.10",
+    "ejs": "7.0.2",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "helmet": "9.0.0",
+    "lodash": "4.18.1",
+    "nanoid": "6.0.2",
+    "pino": "10.4.0",
+    "pino-http": "11.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "npm-run-all2": "9.1.0",
+    "pino-pretty": "13.2.0",
+    "prettier": "3.10.3",
+    "supertest": "7.3.2",
+    "tsx": "4.23.16"
   }
 }

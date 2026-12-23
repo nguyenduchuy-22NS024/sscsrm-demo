@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Purchase Orders</title>
+    <link rel="stylesheet" href="/orders.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Purchase Orders</h1>
+        <a href="/api/orders.csv" download>Export CSV</a>
+      </header>
+      <div class="orders-table">
+        <table>
+        <thead>
+          <tr>
+            <th scope="col">Order</th>
+            <th scope="col">Supplier</th>
+            <th scope="col">Item</th>
+            <th scope="col">Delivery</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% for (const order of orders) { %>
+            <tr>
+              <th scope="row"><%= order.id %></th>
+              <td><%= order.supplier %></td>
+              <td><%= order.item %></td>
+              <td><%= order.deliveryDate %></td>
+              <td><%= order.status %></td>
+            </tr>
+          <% } %>
+        </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>
